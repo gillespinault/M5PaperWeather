@@ -1,0 +1,26 @@
+# OS specific
+.DS_Store
+.fuse_hidden*
+Thumbs.db
+
+# IDE
+.vs
+.vscode/
+*.user
+
+# PlatformIO
+.pio/
+.pioenvs/
+.piolibdeps/
+
+# Build artifacts
+*.o
+*.a
+*.elf
+
+# Tools
+tools
+
+# Sensitive configuration (contains API keys and WiFi passwords)
+src/Config.h
+weather/Config.h

@@ -1,0 +1,53 @@
+/*
+   Copyright (C) 2021 SFini
+
+   This program is free software: you can redistribute it and/or modify
+   it under the terms of the GNU General Public License as published by
+   the Free Software Foundation, either version 3 of the License, or
+   (at your option) any later version.
+
+   This program is distributed in the hope that it will be useful,
+   but WITHOUT ANY WARRANTY; without even the implied warranty of
+   MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+   GNU General Public License for more details.
+
+   You should have received a copy of the GNU General Public License
+   along with this program.  If not, see <http://www.gnu.org/licenses/>.
+*/
+/**
+  * @file Config.h
+  *
+  * Configuration - Copy this file to Config.h and fill in your credentials
+  */
+#pragma once
+
+#define VERSION          "Version 3.0"
+#define CITY_NAME        "Your City"
+
+// Location (get coordinates from Google Maps)
+#define LATITUDE         50.8333
+#define LONGITUDE        4.3070
+
+// OpenWeatherMap API (https://openweathermap.org)
+// Requires OneCall API 3.0 subscription (1000 free requests/day)
+#define OPENWEATHER_SRV  "api.openweathermap.org"
+#define OPENWEATHER_PORT 80
+#define OPENWEATHER_API  "your_openweathermap_api_key"
+
+// Buienradar API (rain forecast - no key required)
+#define BUIENRADAR_SRV   "gps.buienradar.nl"
+#define BUIENRADAR_PORT  443
+
+// STIB API (https://data.stib-mivb.brussels)
+// Register for free API key at the STIB Open Data portal
+#define STIB_SRV         "data.stib-mivb.brussels"
+#define STIB_STOP_ID_1   "1665"  // Your stop ID - direction 1
+#define STIB_STOP_ID_2   "1666"  // Your stop ID - direction 2
+#define STIB_API_KEY     "your_stib_api_key"
+
+// WiFi credentials
+#define WIFI_SSID        "your_wifi_ssid"
+#define WIFI_PW          "your_wifi_password"
+
+// Refresh interval (seconds) - used for normal mode
+#define REFRESH_INTERVAL 900  // 15 minutes
